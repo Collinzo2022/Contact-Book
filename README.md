@@ -11,6 +11,21 @@ This is a command-line application written in Go thats allows you to manage you 
 - Case-insensitive Operations: Search and delete contacts regardless of name casing
 - Menu-driven Interface: Easy to navigate through the application.
 
+## New Features and Improvements
+
+### Edit Contact Funcionality
+- Added `editContact()` function to allow users to update existing contacts.
+- Users can:
+  - Search for a contact by name
+  - View current contact details
+  - Edit name, phone number, or email
+  - Leave any field blank to keep its current value
+- Changes are automatically saved to `contacts.json`.
+
+### Improved Contact Loading
+- Updated `loadContact()` to normalize names to lowercase for consistent searching, deleting, and editing.
+- Ensures that contacts loaded from the file are accessible regardless of casing.
+
 # Prerequisites
 - Go (version 1.16 or higher recommended)
 - Basic terminal knowledge
@@ -58,9 +73,7 @@ Choose an option:
 # Exiting the Program
 1. Select option 0 from the menu to exit the application
 
-# File Operations (To Be Implemented)
-- Option 5 will save contacts to a file(future implementation)
-- Option 6 will load contacts from a file(future implementation)
+
 
 # Code Structure
 **The application uses:**
@@ -77,8 +90,6 @@ Choose an option:
     - deleteContact(): Deletes a contact by name
 
 # Future Improvements
- - Implement file persistence (save/load contacts)
- - Add contact editing functionality
  - Enhance input validation
  - Add email and phone number format validation
 
